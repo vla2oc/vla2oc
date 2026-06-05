@@ -4,7 +4,7 @@
 
 ### I build web products that solve real business problems
 
-*Fullstack Developer · React & Node.js · AI Integration*
+*Frontend Engineer · React & Node.js · AI Integration*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vladkurochka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vladkurochka/)
 [![GitHub](https://img.shields.io/badge/GitHub-vla2oc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vla2oc)
