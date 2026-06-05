@@ -72,19 +72,6 @@ You're working with someone who will question the ticket if there's a better way
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vla2oc&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vla2oc&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
-
-</div>
-
----
-
-<div align="center">
-
 **Open to freelance projects, product roles, and interesting problems.**  
 Let's talk → [LinkedIn](https://www.linkedin.com/in/vladkurochka/)
 
