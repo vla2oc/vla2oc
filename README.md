@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vladkurochka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vladkurochka/)
 [![GitHub](https://img.shields.io/badge/GitHub-vla2oc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vla2oc)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vladkurochka.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-one-mauve-82.vercel.app/)
 
 </div>
 
